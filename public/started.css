@@ -1,0 +1,89 @@
+body {
+            background: url('https://assets.nflxext.com/ffe/siteui/vlv3/3e3e3e3e-3e3e-3e3e-3e3e-3e3e3e3e3e3e/3e3e3e3e-3e3e-3e3e-3e3e-3e3e3e3e3e3e_bg.jpg') no-repeat center center fixed;
+            background-size: cover;
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        .overlay {
+            background: rgba(0,0,0,0.7);
+            position: fixed;
+            top: 0; left: 0; right: 0; bottom: 0;
+            z-index: 1;
+        }
+        .container {
+            position: relative;
+            z-index: 2;
+            width: 100%;
+            max-width: 400px;
+            margin: 80px auto;
+            background: rgba(0,0,0,0.85);
+            padding: 40px 30px 30px 30px;
+            border-radius: 8px;
+            color: #fff;
+            box-shadow: 0 0 20px #000;
+        }
+        .container h1 {
+            margin-bottom: 24px;
+            font-size: 2rem;
+            font-weight: 700;
+            text-align: center;
+        }
+        .input-group {
+            margin-bottom: 18px;
+        }
+        .input-group input {
+            width: 100%;
+            padding: 12px;
+            border: none;
+            border-radius: 4px;
+            margin-top: 6px;
+            font-size: 1rem;
+        }
+        .btn {
+            width: 100%;
+            padding: 12px;
+            background: #e50914;
+            color: #fff;
+            border: none;
+            border-radius: 4px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            cursor: pointer;
+            margin-top: 10px;
+            transition: background 0.2s;
+        }
+        .btn:hover {
+            background: #f40612;
+        }
+        .signup {
+            text-align: center;
+            margin-top: 18px;
+            font-size: 0.95rem;
+        }
+        .signup a {
+            color: #e50914;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .get-started {
+            display: block;
+            width: 100%;
+            margin-top: 24px;
+            background: #fff;
+            color: #e50914;
+            border: none;
+            border-radius: 4px;
+            padding: 12px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background 0.2s, color 0.2s;
+        }
+        .get-started:hover {
+            background: #e50914;
+            color: #fff;
+        }
+        .hidden {
+            display: none;
+        }

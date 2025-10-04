@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Netflix Sign In</title>
+    <link rel="stylesheet" href="started.css">
+</head>
+<body>
+    <div class="overlay"></div>
+    <div class="container" id="welcome-section">
+        <h1>Unlimited movies, TV shows, and more</h1>
+        <p style="text-align:center;">Watch anywhere. Cancel anytime.</p>
+        <button class="get-started" onclick="showLogin()">Get Started</button>
+    </div>
+    <div class="container hidden" id="login-section">
+        <h1>Sign In</h1>
+        <form>
+            <div class="input-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" required autocomplete="email">
+            </div>
+            <div class="input-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" required autocomplete="current-password">
+            </div>
+            <button class="btn" type="submit">Sign In</button>
+        </form>
+        <div class="signup">
+            New to Netflix?
+              <form action="/signup" method="get"> 
+<button class="btn" type="submit">Sign Up</button>
+</form>
+    </div>
+    </div>
+    <script>
+    function showLogin() {
+        document.getElementById('welcome-section').classList.add('hidden');
+        document.getElementById('login-section').classList.remove('hidden');
+    }
+    </script>
+</body>
+</html>

@@ -1,0 +1,117 @@
+ body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: #141414;
+            color: #fff;
+        }
+        .navbar {
+            display: flex;
+            align-items: center;
+            padding: 20px 40px;
+            background: linear-gradient(to bottom, rgba(20,20,20,0.9) 60%, rgba(20,20,20,0));
+            position: fixed;
+            width: 100%;
+            z-index: 10;
+        }
+        .logo {
+            width: 120px;
+            margin-right: 40px;
+        }
+        .nav-links {
+            display: flex;
+            gap: 25px;
+        }
+        .nav-links a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 16px;
+            transition: color 0.2s;
+        }
+        .nav-links a:hover {
+            color: #e50914;
+        }
+        .hero {
+            height: 80vh;
+            background: url('https://assets.nflxext.com/ffe/siteui/vlv3/9b7e2c8c-6e3e-4e6c-8e7d-2e2c6e7e2c6e/9b7e2c8c-6e3e-4e6c-8e7d-2e2c6e7e2c6e_US-en-20230619-popsignuptwoweeks-perspective_alpha_website_large.jpg') center/cover no-repeat;
+            display: flex;
+            align-items: center;
+            justify-content: flex-start;
+            padding-left: 60px;
+            position: relative;
+            margin-top: 70px;
+        }
+        .hero-content {
+            max-width: 500px;
+            background: rgba(20,20,20,0.7);
+            padding: 40px;
+            border-radius: 8px;
+        }
+        .hero-content h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            color: #fff;
+        }
+        .hero-content p {
+            font-size: 1.3rem;
+            margin-bottom: 30px;
+            color: #fff;
+        }
+        .hero-content .cta-btn {
+            background: #e50914;
+            color: #fff;
+            border: none;
+            padding: 15px 40px;
+            font-size: 1.2rem;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: background 0.2s;
+        }
+        .hero-content .cta-btn:hover {
+            background: #b0060f;
+        }
+        .section {
+            padding: 60px 40px 0 40px;
+        }
+        .section h2 {
+            font-size: 2rem;
+            margin-bottom: 25px;
+        }
+        .row {
+            display: flex;
+            gap: 20px;
+            overflow-x: auto;
+            padding-bottom: 20px;
+        }
+        .movie-card {
+            min-width: 200px;
+            height: 300px;
+            background: #222;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.5);
+            transition: transform 0.2s;
+            cursor: pointer;
+        }
+        .movie-card img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+        .movie-card:hover {
+            transform: scale(1.08);
+            z-index: 2;
+        }
+        @media (max-width: 700px) {
+            .hero-content {
+                padding: 20px;
+            }
+            .section {
+                padding: 30px 10px 0 10px;
+            }
+            .navbar {
+                padding: 10px 10px;
+            }
+        }
